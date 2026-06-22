@@ -1,0 +1,7 @@
+com\riftroguelike\economy\EconomyManager.class
+com\riftroguelike\command\RiftCommand.class
+com\riftroguelike\database\PlayerBackupData.class
+com\riftroguelike\database\DatabaseManager.class
+com\riftroguelike\player\PlayerStateManager.class
+com\riftroguelike\gui\DraftGUI.class
+com\riftroguelike\RiftRoguelike.class

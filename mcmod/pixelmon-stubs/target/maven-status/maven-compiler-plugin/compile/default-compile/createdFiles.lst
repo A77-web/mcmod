@@ -1,0 +1,11 @@
+com\pixelmonmod\pixelmon\api\pokemon\Pokemon.class
+com\pixelmonmod\pixelmon\api\pokemon\StatsType.class
+net\minecraft\nbt\NBTBase.class
+com\pixelmonmod\pixelmon\api\pokemon\IVs.class
+com\pixelmonmod\pixelmon\api\storage\StorageProxy.class
+com\pixelmonmod\pixelmon\api\pokemon\PokemonFactory.class
+com\pixelmonmod\pixelmon\api\storage\PlayerPartyStorage.class
+net\minecraft\nbt\CompressedStreamTools.class
+net\minecraft\nbt\CompoundNBT.class
+com\pixelmonmod\pixelmon\api\pokemon\species\Species.class
+net\minecraft\nbt\ListNBT.class

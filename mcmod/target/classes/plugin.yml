@@ -1,0 +1,18 @@
+name: RiftRoguelike
+version: 1.0.0
+main: com.riftroguelike.RiftRoguelike
+api-version: 1.16
+author: YourName
+description: A roguelike dungeon plugin with Pixelmon integration
+softdepend: [Pixelmon, Vault]
+
+commands:
+  rift:
+    description: RiftRoguelike main command
+    usage: /<command> <join|leave>
+    aliases: [riftroguelike, rr]
+
+permissions:
+  rift.use:
+    description: Allows using the rift command
+    default: true
